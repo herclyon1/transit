@@ -4,24 +4,24 @@
  "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
  "fx": {
   "JPY": 1.0,
-  "CNY": 24.190497,
-  "TWD": 4.88451,
-  "VND": 0.006211,
-  "MMK": 0.077182,
-  "EUR": 173.92,
-  "USD": 162.042299,
-  "AUD": 104.387492
+  "CNY": 24.138747,
+  "TWD": 4.870467,
+  "VND": 0.006193,
+  "MMK": 0.07696,
+  "EUR": 173.42,
+  "USD": 162.0142,
+  "AUD": 103.701489
  },
  "fx_source": {
   "JPY": {
    "name": "欧洲央行每日参考汇率",
    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-   "date": "2026-12-15"
+   "date": "2026-12-16"
   },
   "CNY": {
    "name": "欧洲央行每日参考汇率",
    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-   "date": "2026-12-15"
+   "date": "2026-12-16"
   },
   "TWD": {
    "name": "ExchangeRate-API 公开接口（EUR 基准）",
@@ -41,17 +41,17 @@
   "EUR": {
    "name": "欧洲央行每日参考汇率",
    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-   "date": "2026-12-15"
+   "date": "2026-12-16"
   },
   "USD": {
    "name": "欧洲央行每日参考汇率",
    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-   "date": "2026-12-15"
+   "date": "2026-12-16"
   },
   "AUD": {
    "name": "欧洲央行每日参考汇率",
    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-   "date": "2026-12-15"
+   "date": "2026-12-16"
   }
  },
  "ppp": {
@@ -59,7 +59,7 @@
   "CNY": 3.397686,
   "EUR": 0.709983,
   "JPY": 97.08005,
-  "MMK": 520.10645,
+  "MMK": 538.168775,
   "USD": 1,
   "VND": 6990.870705,
   "TWD": null
